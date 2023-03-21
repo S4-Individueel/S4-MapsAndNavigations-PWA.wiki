@@ -84,5 +84,7 @@ Once it started it should display the install logo in the URL bar of the browser
 You now have a working NEXT.js PWA with TypeScript.
 
 ## Conclusion
+In conclusion, this research focused on setting up a PWA using NEXT.js with TypeScript, as part of a school project to develop a maps and navigation app. The research outlined the steps to set up a PWA using NEXT.js and discussed the benefits of PWAs. The final result was a working PWA with a visible install logo in the URL bar of the browser. Overall, this research provides a useful guide for developers looking to set up a PWA using NEXT.js and TypeScript.
 
 ## Advice
+My advice would be to continue exploring the possibilities of PWAs, as they offer a lot of benefits over traditional apps. PWAs are lightweight, fast, and easy to install, and they can work offline and provide a seamless user experience. They are also easier to maintain than native apps since they are built using common web technologies. By building PWAs, you can reach a wider audience, regardless of the user's device or platform, and provide a better user experience. So, I would encourage you to keep learning and experimenting with PWAs, as they represent the future of app development.
